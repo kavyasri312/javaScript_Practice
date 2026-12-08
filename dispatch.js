@@ -11,7 +11,6 @@ function dispatch(){
 function shipped(){
     return new Promise ( (resolve,reject) => {
         resolve("Order Shipped");
-
     });
 }
 function tracking(){
@@ -36,7 +35,6 @@ order().then((orderres)=>{
                     console.log(deliveredres);
                 });
             });
-
         });
     });
 });
