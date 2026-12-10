@@ -30,7 +30,7 @@ fetch("https://jsonplaceholder.typicode.com/photos")
 .then ( (res) => res.json())
 .then((data)=>{
     for(let i=0;i<data.length;i++){
-        console.log(data[i]);
+    console.log(data[i]);
     console.log(data[i].url)
    console.log(data[i].albumId)
    console.log(data[i].title)

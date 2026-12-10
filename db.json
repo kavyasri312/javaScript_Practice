@@ -1,0 +1,29 @@
+{
+  "products": [
+    {
+      "id": "2",
+      "name": "Thrisha"
+    },
+    {
+      "id": "3",
+      "name": "Anu"
+    },
+    {
+      "id": "4",
+      "name": "sreeja"
+    },
+    {
+      "id": "5",
+      "name": "sneha"
+    },
+    {
+      "id": "6",
+      "name": "vyshu"
+    },
+    {
+      "name": "Soumya",
+      "id": "_EexfIKQ1uc"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
